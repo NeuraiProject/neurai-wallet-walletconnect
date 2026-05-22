@@ -1,0 +1,28 @@
+{
+  "name": "neurai-walletconnect-wallet-ref",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reference wallet adapter — bridges WalletConnect v2 WalletKit with @neuraiproject/neurai-jswallet. Implements the 4 standard bip122 methods for Neurai (XNA).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@neuraiproject/neurai-jswallet": "^0.14.3",
+    "@neuraiproject/neurai-message": "^0.9.1",
+    "@walletconnect/web3wallet": "^1.16.1",
+    "buffer": "^6.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-plugin-node-polyfills": "^0.28.0"
+  }
+}
